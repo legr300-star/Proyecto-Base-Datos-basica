@@ -16,5 +16,11 @@
     "usuario": "juan jose",
     "cantidad": 32,
     "total": 1600
+  },
+  {
+    "fecha": "2026-12-05",
+    "usuario": "juan jose",
+    "cantidad": 500,
+    "total": 25000
   }
 ]
